@@ -1,1 +1,1 @@
-# -SPA-_Wordly
+# SPA_Wordly
