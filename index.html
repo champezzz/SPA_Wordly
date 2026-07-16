@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly - Dictionary App</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1 class="logo">📖 Wordly</h1>
+        <p class="tagline">Your personal dictionary companion</p>
+        <button id="theme_toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <form id="search_form" class="search-form">
+                <label for="word_input" class="search-label">Enter a word</label>
+                <div class="search-controls">
+                    <input type="text" id="word_input" name="word" class="search-input" placeholder="Type a word..." autocomplete="on" required>
+                    <button type="submit" id="search_btn" class="search-btn">Search</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="message-section" aria-live="polite">
+            <div id="loading_message" class="loading hidden"><span class="spinner">⏳</span> Looking up your word...</div>
+            <div id="error_message" class="error hidden" role="alert"></div>
+        </section>
+
+        <section id="results_section" class="results-section hidden">
+            <article class="word-card">
+                <header class="word-header">
+                    <h2 id="result_word" class="word-title"></h2>
+                    <span id="result_phonetic" class="phonetic-text"></span>
+                    <button id="audio_btn" class="audio-btn hidden" aria-label="Play pronunciation">🔊</button>
+                    <button id="favorite_btn" class="favorite-btn hidden" aria-label="Save to favorites">🔖</button>
+                </header>
+
+                <div id="meanings_container" class="meanings-container"></div>
+
+                <footer class="word-footer">
+                    <p class="source">Source: <a id="source_link" class="source-link" target="_blank" rel="noopener"></a></p>
+                </footer>
+            </article>
+        </section>
+
+        <section class="favorites-section">
+            <h2 class="section-title">⭐ Your Favorites</h2>
+            <div id="favorites_container" class="favorites-container">
+                <p id="empty_favorites" class="empty-message">No favorite words saved yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/index.js" defer></script>
+</body>
+</html>
