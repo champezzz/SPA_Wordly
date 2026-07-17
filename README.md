@@ -1,4 +1,4 @@
-# SPA_Wordly
+# Wordly 📖
 
 wordly/
 ├── index.html
@@ -9,8 +9,6 @@ wordly/
 ├── assets/
 │   └── screenshot.png
 └── README.md
-
-# Wordly 📖
 
 ## About
 Wordly is a single-page dictionary app. You type in a word, and it searches for it — just like a real dictionary, but interactive and all on one page.
@@ -36,15 +34,14 @@ Wordly is a single-page dictionary app. You type in a word, and it searches for 
 ## API Credit
 This project uses the [Free Dictionary API](https://dictionaryapi.dev/) to fetch word data. Definitions are originally sourced from [Wiktionary](https://www.wiktionary.org/).
 
-# Screenshot
-live Demo & Respository
-live Demo: champezzz.github.io/SPA_Wordly/
+## Screenshot & Live Demo
 
-GitHub repo:https://github.com/champezzz/SPA_Wordly
-GitHub deployment: champezzz.github.io/SPA_Wordly/
+**Live Demo:** champezzz.github.io/SPA_Wordly/
 
-# Author -> Osteen Murimi Champezzz
+**GitHub repo:** https://github.com/champezzz/SPA_Wordly
 
-# License
- 
- education purposes
+## Author
+Osteen Murimi Champezzz
+
+## License
+Education purposes
